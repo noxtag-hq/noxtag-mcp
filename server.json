@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.noxtag/tracking-checker",
+  "title": "noxtag tracking checker",
+  "description": "Checks a web page's GA4, GTM, Consent Mode v2 and ad pixel set-up and returns the fixes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://noxtag.com/developers/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://noxtag.com/api/scan/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token with your free noxtag API key (Bearer nxk_...). Get one at https://noxtag.com/developers/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
