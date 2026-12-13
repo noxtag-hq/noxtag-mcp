@@ -1,0 +1,14 @@
+{
+  "name": "noxtag-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that checks a web page's GA4, GTM, Consent Mode v2 and ad pixel set-up and returns the fixes.",
+  "bin": { "noxtag-mcp": "index.js" },
+  "main": "index.js",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "homepage": "https://noxtag.com/developers/",
+  "repository": { "type": "git", "url": "https://github.com/noxtag-hq/noxtag-mcp" },
+  "keywords": ["mcp", "model-context-protocol", "ga4", "google-analytics", "google-tag-manager", "consent-mode", "tracking"],
+  "author": "The noxtag team <hello@noxtag.com>",
+  "mcpName": "com.noxtag/tracking-checker"
+}
